@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#244536">
+  <title>HUNIVEST — Investasi Properti Syariah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#beranda" aria-label="HUNIVEST beranda"><span class="brand-mark">H</span><span>HUNI<span class="brand-accent">VEST</span><small>Investasi Properti Syariah</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="nav">
+    <a href="#keunggulan">Keunggulan</a><a href="#properti">Properti</a><a href="#kalkulator">Kalkulator</a><a href="#cara-kerja">Cara Kerja</a>
+  </nav>
+  <div class="top-actions"><button class="btn btn-ghost" data-modal="login">Masuk</button><button class="btn btn-gold" data-modal="register">Daftar</button></div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-copy">
+    <span class="eyebrow"><i></i> PLATFORM INVESTASI PROPERTI SYARIAH</span>
+    <h1>Investasi Mudah,<br><em>Masa Depan Cerah.</em></h1>
+    <p>Mulai bangun portofolio properti dengan nominal terjangkau. Jelajahi aset, simulasikan potensi hasil, dan pantau investasi dalam satu platform.</p>
+    <div class="hero-actions"><a class="btn btn-gold btn-large" href="#properti">Jelajahi Properti <b>↗</b></a><button class="btn btn-outline btn-large" data-modal="register">Buat Akun</button></div>
+    <div class="stats"><div><strong>Rp 45M+</strong><span>Simulasi dana terkumpul</span></div><div><strong>1.240+</strong><span>Investor demo</span></div><div><strong>12</strong><span>Properti contoh</span></div></div>
+  </div>
+  <div class="hero-visual"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Bangunan hunian modern dengan taman"><div class="floating-note"><span class="note-icon">✦</span><div><b>Mulai dari Rp10.000</b><small>Simulasi kepemilikan digital</small></div></div><div class="hero-stamp">HUNIVEST<br><small>GROW WITH TRUST</small></div></div>
+</section>
+
+<div class="trust-strip"><span>✦ Transparan</span><span>✦ Simulasi mudah</span><span>✦ Pilihan properti beragam</span><span>✦ Berbasis prinsip syariah</span></div>
+
+<section class="section" id="keunggulan">
+  <div class="section-heading"><span class="eyebrow">KENALI HUNIVEST</span><h2>Mengapa Memilih HUNIVEST?</h2><p>Ruang untuk mulai berinvestasi dengan langkah yang lebih sederhana.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><span class="feature-icon mint">♧</span><h3>Mudah Dimulai</h3><p>Jelajahi simulasi investasi properti dari nominal yang terjangkau.</p></article>
+    <article class="feature-card"><span class="feature-icon peach">◈</span><h3>Informasi Transparan</h3><p>Lihat ringkasan aset, target pendanaan, dan simulasi potensi hasil sebelum memilih.</p></article>
+    <article class="feature-card"><span class="feature-icon lilac">⌂</span><h3>Pilihan Lebih Beragam</h3><p>Jelajahi apartemen, vila, dan properti lain dalam satu katalog.</p></article>
+    <article class="feature-card"><span class="feature-icon butter">✓</span><h3>Belajar Bertahap</h3><p>Pahami alur investasi melalui pengalaman demo yang mudah diikuti.</p></article>
+  </div>
+</section>
+
+<section class="section section-soft" id="properti">
+  <div class="section-title-row"><div><span class="eyebrow">PILIH ASET</span><h2>Properti Pilihan untuk Dieksplorasi</h2><p>Contoh aset untuk kebutuhan demonstrasi HUNIVEST.</p></div><div class="filter-wrap"><input id="propertySearch" type="search" placeholder="Cari properti..."><select id="propertyType"><option value="Semua">Semua tipe</option><option>Apartemen</option><option>Villa</option><option>Hotel</option></select></div></div>
+  <div class="property-grid" id="propertyGrid"></div>
+  <p class="demo-disclaimer">*Nama aset, nominal, target, dan proyeksi pada halaman ini merupakan data simulasi untuk demonstrasi tugas, bukan penawaran investasi.</p>
+</section>
+
+<section class="section calculator-section" id="kalkulator">
+  <div class="section-heading"><span class="eyebrow">SIMULASI</span><h2>Coba Kalkulator Investasi</h2><p>Ubah nominal dan periode untuk melihat contoh perhitungan potensi hasil.</p></div>
+  <div class="calculator">
+    <div class="calc-controls">
+      <label for="amount">Nominal simulasi <strong id="amountLabel">Rp250.000</strong></label>
+      <input id="amount" type="range" min="10000" max="100000000" step="10000" value="250000">
+      <div class="range-labels"><span>Rp10 ribu</span><span>Rp100 juta</span></div>
+      <label for="rate">Asumsi hasil per tahun <strong id="rateLabel">10%</strong></label>
+      <input id="rate" type="range" min="1" max="20" value="10">
+      <div class="range-labels"><span>1%</span><span>20%</span></div>
+      <label>Periode simulasi</label>
+      <div class="periods"><button class="period" data-years="1">1 Tahun</button><button class="period" data-years="3">3 Tahun</button><button class="period active" data-years="5">5 Tahun</button><button class="period" data-years="10">10 Tahun</button></div>
+    </div>
+    <div class="calc-result"><span>Estimasi nilai akhir*</span><strong id="finalValue">Rp365.625</strong><div class="result-row"><span>Nilai awal</span><b id="initialValue">Rp250.000</b></div><div class="result-row"><span>Estimasi hasil kotor</span><b id="grossReturn">Rp125.000</b></div><div class="result-row"><span>Ilustrasi zakat 2,5% dari hasil</span><b id="zakatValue">Rp3.125</b></div><small>*Perhitungan ilustratif dengan pertumbuhan majemuk tahunan dan potongan ilustrasi. Bukan jaminan hasil.</small></div>
+  </div>
+</section>
+
+<section class="section" id="cara-kerja">
+  <div class="section-heading"><span class="eyebrow">CARA KERJA</span><h2>Mulai dalam 4 Langkah</h2><p>Alur sederhana untuk memahami pengalaman menggunakan HUNIVEST.</p></div>
+  <div class="steps"><article><b>01</b><h3>Buat Akun</h3><p>Daftar dan lengkapi profil demo.</p></article><article><b>02</b><h3>Pilih Properti</h3><p>Jelajahi aset yang tersedia.</p></article><article><b>03</b><h3>Simulasikan</h3><p>Atur nominal dan periode investasi.</p></article><article><b>04</b><h3>Pantau Hasil</h3><p>Lihat ringkasan simulasi portofolio.</p></article></div>
+</section>
+
+<section class="section testimonials section-soft"><div class="section-heading"><span class="eyebrow">CERITA PENGGUNA</span><h2>Belajar Investasi dengan Lebih Nyaman</h2></div><div class="quote-grid"><blockquote>“Simulasinya membantu saya memahami angka sebelum menentukan pilihan.”<cite>— Maya · Pengguna Demo</cite></blockquote><blockquote>“Tampilan ringkas dan langkahnya mudah diikuti.”<cite>— Rafi · Pengguna Demo</cite></blockquote><blockquote>“Saya jadi lebih paham cara membaca informasi properti.”<cite>— Alya · Pengguna Demo</cite></blockquote></div></section>
+
+<section class="closing"><span class="eyebrow">LANGKAH PERTAMA DIMULAI DI SINI</span><h2>Siap Mengenal Investasi Properti?</h2><p>Mulai dari eksplorasi properti dan simulasi sederhana. Semua fitur di halaman ini dapat dicoba dalam mode demo.</p><button class="btn btn-light" data-modal="register">Jelajahi HUNIVEST ↗</button></section>
+</main>
+<footer><div class="footer-brand"><a class="brand brand-light" href="#beranda"><span class="brand-mark">H</span><span>HUNI<span class="brand-accent">VEST</span><small>Investasi Properti Syariah</small></span></a><p>Platform demonstrasi edukasi investasi properti syariah.</p></div><div><b>Platform</b><a href="#properti">Properti</a><a href="#kalkulator">Kalkulator</a><a href="#cara-kerja">Cara Kerja</a></div><div><b>Informasi</b><a href="#keunggulan">Tentang HUNIVEST</a><a href="#beranda">Kembali ke atas</a></div><p class="footer-note">© 2026 HUNIVEST. Prototype untuk demonstrasi akademik. Tidak menerima dana dan tidak memproses transaksi.</p></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Tutup">×</button><span class="eyebrow">HUNIVEST DEMO</span><h2 id="modalTitle">Masuk ke akun demo</h2><p id="modalIntro">Gunakan formulir ini untuk mencoba alur antarmuka. Tidak ada akun sungguhan yang dibuat.</p><form id="demoForm"><label>Nama lengkap<input name="name" id="nameField" placeholder="Nama kamu"></label><label>Email<input type="email" required placeholder="nama@email.com"></label><label>Kata sandi<input type="password" required minlength="4" placeholder="Minimal 4 karakter"></label><button class="btn btn-gold btn-full" type="submit" id="formSubmit">Masuk Demo</button></form><p class="form-feedback" id="formFeedback" role="status"></p><button class="switch-mode" id="switchMode">Belum punya akun? Daftar demo</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body></html>
